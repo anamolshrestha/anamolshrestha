@@ -43,17 +43,6 @@ Backend/platform engineer building **distributed systems at fintech scale** — 
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
 </p>
 
-### GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anamolshrestha&show_icons=true&theme=transparent&hide_border=true&title_color=DC143C&icon_color=003893" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anamolshrestha&layout=compact&theme=transparent&hide_border=true&title_color=DC143C" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anamolshrestha&theme=transparent&hide_border=true&ring=DC143C&fire=DC143C&currStreakLabel=DC143C" alt="GitHub streak"/>
-</p>
-
 ---
 
 <picture>
