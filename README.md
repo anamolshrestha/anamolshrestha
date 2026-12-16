@@ -43,9 +43,3 @@ Backend/platform engineer building **distributed systems at fintech scale** — 
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
 </p>
 
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <img alt="Anamol Shrestha neofetch profile" src="light_mode.svg">
-</picture>
