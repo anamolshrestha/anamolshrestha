@@ -10,14 +10,13 @@
   <a href="https://www.linkedin.com/in/anamolshrestha-se"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.linkedin.com/company/dadakada/"><img src="https://img.shields.io/badge/DadaKada-Founder-0B6E4F?style=for-the-badge&logoColor=white" alt="DadaKada"/></a>
   <img src="https://img.shields.io/badge/Fort_Worth-Texas-DC143C?style=for-the-badge" alt="Location"/>
-  <img src="https://img.shields.io/badge/Open_to-Principal_%7C_FDE-003893?style=for-the-badge" alt="Open to work"/>
 </p>
 
 ---
 
 ### About me
 
-Backend/platform engineer building **distributed systems at fintech scale** — then deploying AI on top of them where customers actually feel it.
+Currently **Principal AI Full Stack Software Engineer at Fidelity Investments** — backend/platform engineer building **distributed systems at fintech scale** — then deploying AI on top of them where customers actually feel it.
 
 - 🔭 **Now:** Modernizing Money Movement APIs to the latest Spring Boot + Camunda workflow automation at **Fidelity**; platform SDKs adopted by **50+ engineering teams** at 99.9% uptime
 - 🤖 **AI / Forward Deployed:** LangGraph multi-agent systems on AWS Bedrock AgentCore, with guardrails and evals; RAG and Claude Agent SDK
